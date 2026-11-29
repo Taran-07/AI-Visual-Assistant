@@ -1,0 +1,1 @@
+{"vocab_size": 5000, "max_len": 24, "units": 512, "emb": 256, "attention": true}

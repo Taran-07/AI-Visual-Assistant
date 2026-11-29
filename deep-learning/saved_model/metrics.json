@@ -1,0 +1,18 @@
+{
+  "baseline_cnn_lstm": {
+    "BLEU-1": 0.3775,
+    "BLEU-2": 0.2184,
+    "BLEU-3": 0.1186,
+    "BLEU-4": 0.0706,
+    "sec_per_image_batch_decode": 0.0264,
+    "train_seconds": 624
+  },
+  "attention_cnn_lstm": {
+    "BLEU-1": 0.5779,
+    "BLEU-2": 0.3986,
+    "BLEU-3": 0.2686,
+    "BLEU-4": 0.1785,
+    "sec_per_image_batch_decode": 0.0343,
+    "train_seconds": 311
+  }
+}

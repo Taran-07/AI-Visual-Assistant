@@ -1,0 +1,3 @@
+@import "tailwindcss";
+html { font-size: var(--base, 16px); }
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
